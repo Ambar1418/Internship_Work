@@ -50,9 +50,9 @@ mongoose
   .connect(MONGODB_URI)
   .then(() => {
     console.log('🚀 Successfully connected to MongoDB Atlas database.');
-    app.listen(PORT, '127.0.0.1', () => {
-      console.log(`📡 Backend Server listening on http://127.0.0.1:${PORT}`);
-    });
+    app.listen(PORT, '0.0.0.0', () => {
+  console.log(`📡 Backend Server listening on port ${PORT}`);
+});
   })
   .catch((error) => {
     console.error('❌ Connection error to MongoDB Atlas database failed:', error.message);
